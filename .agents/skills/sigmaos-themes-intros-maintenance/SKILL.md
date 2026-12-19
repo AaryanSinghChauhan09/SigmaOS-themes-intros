@@ -1,6 +1,6 @@
 ---
 name: sigmaos-themes-intros-maintenance
-description: Maintain SigmaOS-themes-intros (sigmaos): Maintain SigmaOS-themes-intros implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-themes-intros (sigmaos): Maintain SigmaOS-themes-intros implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-themes-intros Maintenance & Parity Skill
