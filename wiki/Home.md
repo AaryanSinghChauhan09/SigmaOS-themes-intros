@@ -1,6 +1,6 @@
 # SigmaOS-themes-intros
 
-SigmaOS -themes-intros component.
+**This repository is archived.**.
 
 ## Overview
 
