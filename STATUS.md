@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS -themes-intros component
+- **Description:** **This repository is archived.**
 - **Working State:** **Implemented (Tests Missing/Unverified)**
 - **Component Metadata:** Name `themes-intros` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
