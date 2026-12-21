@@ -6,6 +6,12 @@
 - **Implementation:** No source files detected yet (meta/docs scaffold)
 - **Tests:** none detected
 
+## Status
+
+**consolidated** — consolidated into `SigmaOS-themes`
+
+Empty scaffold repo (metadata only, no implementation). Working alternative exists in SigmaOS-themes. Repo archived (reversible via unarchive).
+
 ## Build & Test
 
 ```sh
