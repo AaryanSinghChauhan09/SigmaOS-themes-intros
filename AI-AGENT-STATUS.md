@@ -9,9 +9,9 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Component:** SigmaOS-themes-intros
 - **Description:** **This repository is archived.**
 - **Implementation:** 1 shell script(s), ~79 LOC
-- **Language:** shell · **Maturity:** Implemented
+- **Language:** shell · **Maturity:** Consolidated
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: replace generic wiki overview with real component description (2026-12-21)
+- **Last commit:** docs: fix COMPONENT.toml case in AGENTS.md; normalize language field (2026-12-23)
 - **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
@@ -25,8 +25,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 ## What's next
 
-- **Declared maturity:** `Implemented`
-- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- **Declared maturity:** `Consolidated`
+- Verify declared maturity against `cargo test` evidence in STATUS.md; close any gap before claiming a higher tier.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## AI agent rules for future development
