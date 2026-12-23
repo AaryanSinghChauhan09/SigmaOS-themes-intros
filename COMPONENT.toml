@@ -3,6 +3,7 @@ name = "SigmaOS-themes-intros"
 description = "**This repository is archived.**"
 id = "sigmaos-themes-intros"
 kind = "component"
+language = "shell"
 license = "GPL-3.0-or-later"
 
 [component.metadata]
